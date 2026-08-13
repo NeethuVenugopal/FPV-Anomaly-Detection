@@ -1,0 +1,5 @@
+rule,flag_count,physics_nominal_proxy_count,physics_nominal_proxy_pct_of_flags,interpretation_limit
+Isolation Forest,696,38,5.459770114942529,Proxy only; not a false-positive rate
+Dense autoencoder,3214,119,3.702551337896702,Proxy only; not a false-positive rate
+Intersection,74,2,2.7027027027027026,Proxy only; not a false-positive rate
+Union,3836,155,4.040667361835245,Proxy only; not a false-positive rate

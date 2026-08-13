@@ -1,0 +1,5 @@
+rule,flag_count,chosen_k,silhouette_score,mean_pairwise_ari,minimum_pairwise_ari,stability_note
+Isolation Forest,696,2,0.7573111880719416,1.0,1.0,Same flagged observations; five K-means initializations
+Dense autoencoder,3214,2,0.6696779779878225,1.0,1.0,Same flagged observations; five K-means initializations
+Intersection,74,2,0.8819453074216593,1.0,1.0,Same flagged observations; five K-means initializations
+Union,3836,3,0.6195207300877738,1.0,1.0,Same flagged observations; five K-means initializations

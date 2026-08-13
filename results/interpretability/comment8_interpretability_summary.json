@@ -1,0 +1,32 @@
+{
+  "reference_observations": 148342,
+  "evaluation_observations": 204572,
+  "union_observations": 3836,
+  "features": [
+    "poa_wm2",
+    "panel_temp_c",
+    "delta_panel_water_c",
+    "ambient_temp_c",
+    "rh_pct"
+  ],
+  "isolation_forest_attribution": "Permutation SHAP applied to the exact negative score_samples output, using fixed reference-background and balanced flagged/nonflagged evaluation samples.",
+  "isolation_forest_shap_metadata": {
+    "shap_version": "0.52.0",
+    "explainer": "model-agnostic permutation SHAP",
+    "explained_output": "-IsolationForest.score_samples on standardized features",
+    "random_seed": 42,
+    "background_source": "fixed sample from the eligible 2022 Orlando reference",
+    "background_observations": 100,
+    "explained_flagged_observations": 250,
+    "explained_nonflagged_observations": 250,
+    "maximum_absolute_additivity_error": 1.7763568394002505e-15,
+    "mean_absolute_additivity_error": 7.404077351225169e-16,
+    "interpretation": "Positive SHAP values increase the Isolation Forest anomaly score; negative values decrease it. Results explain this branch only."
+  },
+  "autoencoder_attribution": "Exact squared reconstruction-error component for each standardized feature; the five components sum to five times the reported mean-squared-error score.",
+  "ensemble_attribution": "Exact branch provenance for the deterministic Boolean OR; SHAP is not applied to the union because it is not a learned fusion model.",
+  "cluster_attribution": "K-means centers expressed in reference-standardized feature space, supplemented by original-scale cluster medians.",
+  "routing_attribution": "Exact deterministic predicate, threshold margin, hypothesis-level category, and routing outcome for each cluster.",
+  "shap_scope_limit": "The existing SHAP analysis explains only the Isolation Forest branch and must not be interpreted as explaining autoencoder scores, Boolean union membership, K-means assignment, or guardrail routing.",
+  "fault_label_limit": "The audit explains model and routing behavior but cannot establish physical fault causes, diagnostic accuracy, or false-positive rates without verified labels."
+}

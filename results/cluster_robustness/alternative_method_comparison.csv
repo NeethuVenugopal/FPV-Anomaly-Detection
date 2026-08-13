@@ -1,0 +1,4 @@
+method,observations,clusters,silhouette_score,ari_vs_kmeans,minimum_cluster_size,maximum_cluster_size,mean_pairwise_seed_ari,minimum_pairwise_seed_ari
+K-means,3836,3,0.6195207300877738,1.0,577,1642,1.0,1.0
+Gaussian mixture,3836,3,0.6156238414698992,0.9515818888353117,563,1660,1.0,1.0
+BIRCH,3836,3,0.43476279547662333,0.5126122369371073,750,2223,,

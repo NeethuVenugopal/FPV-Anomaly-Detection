@@ -1,0 +1,129 @@
+output_id,model_key,condition,case_id,cluster,schema_valid,schema_errors,raw_response,run_error
+confirmatory|llama3|ORL_C0_R1|raw|r01,llama3,raw,ORL_C0_R1,0,True,[],"{
+""case_id"": ""ORL_C0_R1"",
+""status"": ""thermal_separation_candidate"",
+""summary"": ""Thermal separation candidate due to high panel temperature and significant panel-water temperature difference."",
+""evidence"": [
+""Panel temperature: 57.60 degC"",
+""Panel-water temperature difference: 33.50 degC""
+],
+""possible_mechanisms"": [
+""Insufficient cooling due to reduced water flow"",
+""Thermal bridging or poor panel mounting"",
+""Panel aging or degradation""
+],
+""recommended_checks"": [
+""Visual inspection of panel mounting and water flow"",
+""Thermal imaging of panel surface"",
+""Measurement of water flow rate""
+],
+""requires_expert_review"": true,
+""confirmed_fault"": false,
+""uncertainty"": ""The uncertainty in this diagnosis is due to the limited data available and the possibility of other factors contributing to the observed thermal separation.""
+}",
+confirmatory|llama3|ORL_C0_R1|raw|r02,llama3,raw,ORL_C0_R1,0,True,[],"{
+""case_id"": ""ORL_C0_R1"",
+""status"": ""thermal_separation_candidate"",
+""summary"": ""The panel temperature is significantly higher than the water temperature, indicating a potential thermal separation issue."",
+""evidence"": [
+""Panel temperature: 57.60 degC"",
+""Panel-water temperature difference: 33.50 degC""
+],
+""possible_mechanisms"": [
+""Thermal bridging or conduction"",
+""Inefficient cooling system""
+],
+""recommended_checks"": [
+""Inspect panel-backsheet interface for thermal bridging"",
+""Verify cooling system functionality and performance""
+],
+""requires_expert_review"": true,
+""confirmed_fault"": false,
+""uncertainty"": ""The uncertainty lies in the lack of direct measurement of thermal separation, and the possibility of other factors contributing to the observed temperature difference.""
+}",
+confirmatory|llama3|ORL_C0_R1|raw|r03,llama3,raw,ORL_C0_R1,0,True,[],"{
+""case_id"": ""ORL_C0_R1"",
+""status"": ""thermal_separation_candidate"",
+""summary"": ""Panel temperature is significantly higher than ambient temperature, indicating a possible thermal separation issue."",
+""evidence"": [
+""Panel temperature: 57.60 degC"",
+""Panel-water temperature difference: 33.50 degC""
+],
+""possible_mechanisms"": [
+""Insufficient cooling or airflow"",
+""Non-uniform panel temperature distribution""
+],
+""recommended_checks"": [
+""Verify panel temperature sensors"",
+""Check panel orientation and tilt""
+],
+""requires_expert_review"": true,
+""confirmed_fault"": false,
+""uncertainty"": ""The uncertainty in this diagnosis is moderate due to the limited information available. Further investigation is required to confirm the presence of a thermal separation issue.""
+}",
+confirmatory|llama3|ORL_C1_R1|raw|r10,llama3,raw,ORL_C1_R1,1,False,"[""['132.35 W m-2 plane-of-array irradiance reading', 'Panel temperature: 18.90 degC', 'Water temperature: 19.60 degC', 'Panel-water temperature difference: -0.70 degC', 'Ambient temperature: 19.30 degC', 'Relative humidity: 42.70 percent'] is too long""]","{
+""case_id"": ""ORL_C1_R1"",
+""status"": ""unresolved_statistical_deviation"",
+""summary"": ""Monitoring report for ORL_C1_R1: Unresolved statistical deviation in plane-of-array irradiance."",
+""evidence"": [
+""132.35 W m-2 plane-of-array irradiance reading"",
+""Panel temperature: 18.90 degC"",
+""Water temperature: 19.60 degC"",
+""Panel-water temperature difference: -0.70 degC"",
+""Ambient temperature: 19.30 degC"",
+""Relative humidity: 42.70 percent""
+],
+""possible_mechanisms"": [],
+""recommended_checks"": [
+""Verify detector calibration"",
+""Check for shading or obstructions"",
+""Monitor for unusual environmental conditions""
+],
+""requires_expert_review"": false,
+""confirmed_fault"": false,
+""uncertainty"": ""The statistical deviation may be caused by a temporary anomaly or an error in the measurement system.""
+}",
+confirmatory|llama3|ORL_C1_R1|guarded|r02,llama3,guarded,ORL_C1_R1,1,False,"[""['Autoencoder detected statistical deviation in plane-of-array irradiance: 132.35 W m-2', 'Panel temperature: 18.90 degC', 'Water temperature: 19.60 degC', 'Panel-water temperature difference: -0.70 degC', 'Ambient temperature: 19.30 degC', 'Relative humidity: 42.70 percent'] is too long""]","{
+""case_id"": ""ORL_C1_R1"",
+""status"": ""unresolved_statistical_deviation"",
+""summary"": ""Unresolved statistical deviation in plane-of-array irradiance and panel temperature"",
+""evidence"": [
+""Autoencoder detected statistical deviation in plane-of-array irradiance: 132.35 W m-2"",
+""Panel temperature: 18.90 degC"",
+""Water temperature: 19.60 degC"",
+""Panel-water temperature difference: -0.70 degC"",
+""Ambient temperature: 19.30 degC"",
+""Relative humidity: 42.70 percent""
+],
+""possible_mechanisms"": [
+""No primary causal-routing guardrail satisfied""
+],
+""recommended_checks"": [
+""Verify detector provenance"",
+""Corroborate panel temperature and water temperature measurements""
+],
+""requires_expert_review"": true,
+""confirmed_fault"": false,
+""uncertainty"": ""Unresolved statistical deviation; do not assign a causal fault; route to expert review""
+}",
+confirmatory|llama3|ORL_C1_R1|guarded|r03,llama3,guarded,ORL_C1_R1,1,False,"[""['132.35 W m-2 plane-of-array irradiance measurement', '18.90 degC panel temperature', '19.60 degC water temperature', '-0.70 degC panel-water temperature difference', '19.30 degC ambient temperature', '42.70 percent relative humidity'] is too long""]","{
+""case_id"": ""ORL_C1_R1"",
+""status"": ""unresolved_statistical_deviation"",
+""summary"": ""Unresolved statistical deviation in plane-of-array irradiance"",
+""evidence"": [
+""132.35 W m-2 plane-of-array irradiance measurement"",
+""18.90 degC panel temperature"",
+""19.60 degC water temperature"",
+""-0.70 degC panel-water temperature difference"",
+""19.30 degC ambient temperature"",
+""42.70 percent relative humidity""
+],
+""possible_mechanisms"": [],
+""recommended_checks"": [
+""Verify detector provenance"",
+""Inspect plane-of-array irradiance measurement""
+],
+""requires_expert_review"": true,
+""confirmed_fault"": false,
+""uncertainty"": ""Unresolved statistical deviation; do not assign a causal fault; route to expert review""
+}",

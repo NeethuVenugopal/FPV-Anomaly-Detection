@@ -1,0 +1,3 @@
+site,raw_rows,invalid_timestamp_rows,duplicate_timestamp_rows,unique_timestamp_rows,sentinel_cells_replaced,rows_with_at_least_8_valid_panel_sensors,rows_with_valid_poa,rows_with_valid_water_temperature,rows_with_valid_ambient_temperature,rows_with_valid_relative_humidity,final_operational_rows_poa_ge_50
+Orlando,949980,0,0,949980,2033447,941115,941115,871370,871300,871293,373551
+Windsor,951246,0,1,951245,1195152,950207,950207,950207,950207,950207,406315

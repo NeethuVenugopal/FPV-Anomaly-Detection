@@ -1,0 +1,3 @@
+training_site,training_period,training_observations,if_score_99th_percentile,ae_mse_99th_percentile,ae_iterations,ae_final_loss,ae_final_validation_loss,autoencoder_architecture
+Orlando,2022,148342,0.6281616150080762,1.0685750034831685,50,0.17447145283222198,0.1744982898235321,5-4-2-4-5
+Windsor,2022-10-01 to 2023-09-30,226729,0.6031349372300945,0.5532530789360822,47,0.09309752285480499,0.09338453412055969,5-4-2-4-5

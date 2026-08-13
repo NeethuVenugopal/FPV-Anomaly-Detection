@@ -1,0 +1,9 @@
+rule,prompt_routing,clusters,observations
+Dense autoencoder,Expert-review prompt,1,1621
+Dense autoencoder,LLM diagnostic prompt,1,1593
+Intersection,Expert-review prompt,1,56
+Intersection,LLM diagnostic prompt,1,18
+Isolation Forest,Expert-review prompt,1,623
+Isolation Forest,LLM diagnostic prompt,1,73
+Union,Expert-review prompt,2,2194
+Union,LLM diagnostic prompt,1,1642

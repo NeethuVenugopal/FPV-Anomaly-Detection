@@ -1,0 +1,16 @@
+cohort,observations,feature,mean_absolute_shap,mean_signed_shap,importance_rank,explained_output
+All explained,500,poa_wm2,0.009635197956818097,0.0027274613425701606,5,negative Isolation Forest score_samples
+All explained,500,panel_temp_c,0.028128367432259268,0.025477911427665482,2,negative Isolation Forest score_samples
+All explained,500,delta_panel_water_c,0.020410274507765863,0.017097356843022382,3,negative Isolation Forest score_samples
+All explained,500,ambient_temp_c,0.04375575100863954,0.04063329806495072,1,negative Isolation Forest score_samples
+All explained,500,rh_pct,0.014441211237267089,0.006075508405865496,4,negative Isolation Forest score_samples
+IF flagged,250,poa_wm2,0.009847403935969019,0.0042209718700569636,5,negative Isolation Forest score_samples
+IF flagged,250,panel_temp_c,0.04592574202418221,0.04592367699692683,2,negative Isolation Forest score_samples
+IF flagged,250,delta_panel_water_c,0.030297551416411012,0.030297551416411012,3,negative Isolation Forest score_samples
+IF flagged,250,ambient_temp_c,0.06982597184565478,0.06968703371816566,1,negative Isolation Forest score_samples
+IF flagged,250,rh_pct,0.016478698867007886,0.013809040955287665,4,negative Isolation Forest score_samples
+IF not flagged,250,poa_wm2,0.00942299197766717,0.0012339508150833566,5,negative Isolation Forest score_samples
+IF not flagged,250,panel_temp_c,0.01033099284033632,0.005032145858404156,4,negative Isolation Forest score_samples
+IF not flagged,250,delta_panel_water_c,0.010522997599120742,0.003897162269633756,3,negative Isolation Forest score_samples
+IF not flagged,250,ambient_temp_c,0.017685530171624202,0.011579562411735814,1,negative Isolation Forest score_samples
+IF not flagged,250,rh_pct,0.012403723607526304,-0.0016580241435566747,2,negative Isolation Forest score_samples

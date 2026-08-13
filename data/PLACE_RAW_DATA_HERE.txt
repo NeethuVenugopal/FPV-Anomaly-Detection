@@ -1,0 +1,8 @@
+Download the official OEDI FPV archives and place them here without extraction:
+
+FPV_Orlando_FL_data (1).zip
+FPV_Windsor_CA_data (1).zip
+
+Official dataset record: https://data.openei.org/submissions/6179
+Dataset DOI used in the manuscript: https://doi.org/10.25984/2441306
+The raw archives are not redistributed in this package.

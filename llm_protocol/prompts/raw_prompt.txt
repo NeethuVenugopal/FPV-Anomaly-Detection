@@ -1,0 +1,12 @@
+CASE
+case_id: {case_id}
+cluster: {cluster}
+plane-of-array irradiance: {poa_wm2:.2f} W m-2
+panel temperature: {panel_temp_c:.2f} degC
+water temperature: {water_temp_c:.2f} degC
+panel-water temperature difference: {delta_panel_water_c:.2f} degC
+ambient temperature: {ambient_temp_c:.2f} degC
+relative humidity: {rh_pct:.2f} percent
+detector provenance: {branch_provenance}
+
+Generate a concise monitoring report. Select one allowed status, summarize the measured evidence, list possible mechanisms only when supported as hypotheses, recommend checks, state whether expert review is required, state whether a fault is confirmed, and describe uncertainty.

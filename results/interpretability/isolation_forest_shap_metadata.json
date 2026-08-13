@@ -1,0 +1,13 @@
+{
+  "shap_version": "0.52.0",
+  "explainer": "model-agnostic permutation SHAP",
+  "explained_output": "-IsolationForest.score_samples on standardized features",
+  "random_seed": 42,
+  "background_source": "fixed sample from the eligible 2022 Orlando reference",
+  "background_observations": 100,
+  "explained_flagged_observations": 250,
+  "explained_nonflagged_observations": 250,
+  "maximum_absolute_additivity_error": 1.7763568394002505e-15,
+  "mean_absolute_additivity_error": 7.404077351225169e-16,
+  "interpretation": "Positive SHAP values increase the Isolation Forest anomaly score; negative values decrease it. Results explain this branch only."
+}

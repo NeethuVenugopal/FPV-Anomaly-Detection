@@ -1,0 +1,4 @@
+comparison,common_observations,baseline_k,comparison_k,common_observation_ari,mean_matched_centroid_distance_standardized,maximum_matched_centroid_distance_standardized
+q=0.990 vs q=0.975,3836,3,2,0.7212006954040184,,
+q=0.990 vs q=0.990,3836,3,3,1.0,0.0,0.0
+q=0.990 vs q=0.995,1891,3,2,0.8821895315475696,,

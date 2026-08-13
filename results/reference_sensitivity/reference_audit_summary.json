@@ -1,0 +1,61 @@
+{
+  "reference_audit": {
+    "reference_observations": 148342,
+    "eligible_reference_months": [
+      "2022-02",
+      "2022-05",
+      "2022-06",
+      "2022-07",
+      "2022-08",
+      "2022-09",
+      "2022-11",
+      "2022-12"
+    ],
+    "preliminary_if_count": 1484,
+    "preliminary_if_rate_pct": 1.0003909883916895,
+    "preliminary_ae_count": 1484,
+    "preliminary_ae_rate_pct": 1.0003909883916895,
+    "preliminary_intersection_count": 442,
+    "preliminary_intersection_rate_pct": 0.2979601191840477,
+    "preliminary_union_count": 2526,
+    "preliminary_union_rate_pct": 1.7028218575993312,
+    "range_checks": {
+      "poa_below_50": 0,
+      "poa_above_1500": 0,
+      "panel_temp_outside_bounds": 0,
+      "water_temp_outside_bounds": 0,
+      "ambient_temp_outside_bounds": 0,
+      "rh_outside_bounds": 0,
+      "missing_core_feature_cells": 0,
+      "panel_sensor_count_below_8": 0
+    }
+  },
+  "future_evaluation_observations": 204572,
+  "alternative_reference_windows": {
+    "Early eligible 2022 (Feb-Aug)": {
+      "observations": 101059,
+      "months": [
+        "2022-02",
+        "2022-05",
+        "2022-06",
+        "2022-07",
+        "2022-08"
+      ]
+    },
+    "Late eligible 2022 (Jul-Dec)": {
+      "observations": 88089,
+      "months": [
+        "2022-07",
+        "2022-08",
+        "2022-09",
+        "2022-11",
+        "2022-12"
+      ]
+    }
+  },
+  "interpretation": [
+    "The reference period is an unsupervised operational baseline, not verified fault-free data.",
+    "Preliminary score screening is a sensitivity test and not independent fault confirmation.",
+    "Alternative chronological windows evaluate dependence on the selected reference period."
+  ]
+}

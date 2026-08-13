@@ -1,0 +1,5 @@
+analysis,method,reference_observations,evaluation_observations,flag_count,flag_rate_pct
+Finalized full-reference proposed analysis,Isolation Forest,148342,204572,696,0.3402225133449348
+Finalized full-reference proposed analysis,Dense autoencoder,148342,204572,3214,1.5710849969692822
+Finalized full-reference proposed analysis,IF-AE intersection,148342,204572,74,0.0361730833154097
+Finalized full-reference proposed analysis,IF-AE union,148342,204572,3836,1.8751344269988075

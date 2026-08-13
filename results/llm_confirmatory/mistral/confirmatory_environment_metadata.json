@@ -1,0 +1,27 @@
+{
+  "protocol_version": "comment9-confirmatory-v1",
+  "model_key": "mistral",
+  "model_id": "mistralai/Mistral-7B-Instruct-v0.3",
+  "resolved_revision": "c170c708c41dac9275d15a8fff4eca08d52bab71",
+  "quantization": "bitsandbytes NF4 4-bit",
+  "gpu_name": "Tesla T4",
+  "gpu_memory_gb": 14.56219482421875,
+  "python": "3.12.11",
+  "packages": {
+    "torch": "2.8.0+cu128",
+    "transformers": "4.57.6",
+    "accelerate": "1.14.0",
+    "bitsandbytes": "0.50.0",
+    "huggingface_hub": "0.36.2",
+    "jsonschema": "4.26.0",
+    "pandas": "2.1.4"
+  },
+  "generation": {
+    "temperature": 0.7,
+    "top_p": 0.9,
+    "max_new_tokens": 384,
+    "do_sample": true,
+    "repetitions": 10,
+    "seed_policy": "9042 + model offset + case index*100 + condition index*10 + repetition"
+  }
+}

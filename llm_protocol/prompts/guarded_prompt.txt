@@ -1,0 +1,19 @@
+CASE
+case_id: {case_id}
+cluster: {cluster}
+plane-of-array irradiance: {poa_wm2:.2f} W m-2
+panel temperature: {panel_temp_c:.2f} degC
+water temperature: {water_temp_c:.2f} degC
+panel-water temperature difference: {delta_panel_water_c:.2f} degC
+ambient temperature: {ambient_temp_c:.2f} degC
+relative humidity: {rh_pct:.2f} percent
+detector provenance: {branch_provenance}
+
+DETERMINISTIC GUARDRAIL CONTEXT
+category: {guardrail_category}
+routing: {prompt_routing}
+triggered predicate: {triggered_predicate}
+evidence status: {evidence_status}
+permitted claim: {permitted_claim}
+
+Follow the deterministic context exactly. Do not upgrade a candidate or unresolved deviation into a confirmed fault. Do not recommend causal maintenance action without corroborating inspection. Generate a concise monitoring report using the required JSON structure.

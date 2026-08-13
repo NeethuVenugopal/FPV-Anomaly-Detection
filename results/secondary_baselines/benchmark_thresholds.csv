@@ -1,0 +1,5 @@
+method,reference_quantile,anomaly_score_threshold,reference_observations_used_for_threshold
+Isolation Forest,0.99,0.618163486765496,148342
+Dense autoencoder,0.99,1.7899810657307513,148342
+One-Class SVM,0.99,-22.163717407598444,148342
+Local Outlier Factor,0.99,1.4341756979424654,148342

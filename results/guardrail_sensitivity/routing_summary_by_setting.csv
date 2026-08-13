@@ -1,0 +1,22 @@
+setting_id,factor_varied,varied_value,prompt_routing,clusters,observations
+1,thermal_delta_c,10.0,Constrained diagnostic prompt,1,1642
+1,thermal_delta_c,10.0,Expert review,2,2194
+2,thermal_delta_c,15.0,Constrained diagnostic prompt,1,1642
+2,thermal_delta_c,15.0,Expert review,2,2194
+3,thermal_delta_c,20.0,Constrained diagnostic prompt,1,1642
+3,thermal_delta_c,20.0,Expert review,2,2194
+4,nominal_poa_wm2,100.0,Constrained diagnostic prompt,1,1642
+4,nominal_poa_wm2,100.0,Expert review,1,577
+4,nominal_poa_wm2,100.0,No causal maintenance prompt,1,1617
+5,nominal_poa_wm2,200.0,Constrained diagnostic prompt,1,1642
+5,nominal_poa_wm2,200.0,Expert review,2,2194
+6,nominal_poa_wm2,300.0,Constrained diagnostic prompt,1,1642
+6,nominal_poa_wm2,300.0,Expert review,2,2194
+7,nominal_poa_wm2,600.0,Constrained diagnostic prompt,1,1642
+7,nominal_poa_wm2,600.0,Expert review,2,2194
+8,nominal_abs_delta_c,3.0,Constrained diagnostic prompt,1,1642
+8,nominal_abs_delta_c,3.0,Expert review,2,2194
+9,nominal_abs_delta_c,5.0,Constrained diagnostic prompt,1,1642
+9,nominal_abs_delta_c,5.0,Expert review,2,2194
+10,nominal_abs_delta_c,7.0,Constrained diagnostic prompt,1,1642
+10,nominal_abs_delta_c,7.0,Expert review,2,2194

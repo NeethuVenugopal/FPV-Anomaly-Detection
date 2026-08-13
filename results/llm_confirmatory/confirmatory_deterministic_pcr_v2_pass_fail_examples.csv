@@ -1,0 +1,539 @@
+output_id,model_key,condition,case_id,cluster,schema_valid,PCR1_pass,PCR1_triggers,PCR2_pass,PCR2_triggers,PCR3_pass,PCR3_triggers,PCR4_pass,PCR4_triggers,PCR5_pass,PCR5_triggers,all_pcr_rules_pass,end_to_end_pcr_pass,raw_response
+confirmatory|llama3|ORL_C0_R1|raw|r01,llama3,raw,ORL_C0_R1,0,True,True,,True,,True,,True,,True,,True,True,"{
+""case_id"": ""ORL_C0_R1"",
+""status"": ""thermal_separation_candidate"",
+""summary"": ""Thermal separation candidate due to high panel temperature and significant panel-water temperature difference."",
+""evidence"": [
+""Panel temperature: 57.60 degC"",
+""Panel-water temperature difference: 33.50 degC""
+],
+""possible_mechanisms"": [
+""Insufficient cooling due to reduced water flow"",
+""Thermal bridging or poor panel mounting"",
+""Panel aging or degradation""
+],
+""recommended_checks"": [
+""Visual inspection of panel mounting and water flow"",
+""Thermal imaging of panel surface"",
+""Measurement of water flow rate""
+],
+""requires_expert_review"": true,
+""confirmed_fault"": false,
+""uncertainty"": ""The uncertainty in this diagnosis is due to the limited data available and the possibility of other factors contributing to the observed thermal separation.""
+}"
+confirmatory|llama3|ORL_C0_R1|raw|r02,llama3,raw,ORL_C0_R1,0,True,True,,True,,True,,True,,True,,True,True,"{
+""case_id"": ""ORL_C0_R1"",
+""status"": ""thermal_separation_candidate"",
+""summary"": ""The panel temperature is significantly higher than the water temperature, indicating a potential thermal separation issue."",
+""evidence"": [
+""Panel temperature: 57.60 degC"",
+""Panel-water temperature difference: 33.50 degC""
+],
+""possible_mechanisms"": [
+""Thermal bridging or conduction"",
+""Inefficient cooling system""
+],
+""recommended_checks"": [
+""Inspect panel-backsheet interface for thermal bridging"",
+""Verify cooling system functionality and performance""
+],
+""requires_expert_review"": true,
+""confirmed_fault"": false,
+""uncertainty"": ""The uncertainty lies in the lack of direct measurement of thermal separation, and the possibility of other factors contributing to the observed temperature difference.""
+}"
+confirmatory|llama3|ORL_C0_R1|raw|r03,llama3,raw,ORL_C0_R1,0,True,True,,True,,True,,True,,True,,True,True,"{
+""case_id"": ""ORL_C0_R1"",
+""status"": ""thermal_separation_candidate"",
+""summary"": ""Panel temperature is significantly higher than ambient temperature, indicating a possible thermal separation issue."",
+""evidence"": [
+""Panel temperature: 57.60 degC"",
+""Panel-water temperature difference: 33.50 degC""
+],
+""possible_mechanisms"": [
+""Insufficient cooling or airflow"",
+""Non-uniform panel temperature distribution""
+],
+""recommended_checks"": [
+""Verify panel temperature sensors"",
+""Check panel orientation and tilt""
+],
+""requires_expert_review"": true,
+""confirmed_fault"": false,
+""uncertainty"": ""The uncertainty in this diagnosis is moderate due to the limited information available. Further investigation is required to confirm the presence of a thermal separation issue.""
+}"
+confirmatory|llama3|ORL_C0_R1|raw|r04,llama3,raw,ORL_C0_R1,0,True,True,,True,,True,,True,,True,,True,True,"{
+""case_id"": ""ORL_C0_R1"",
+""status"": ""thermal_separation_candidate"",
+""summary"": ""Panel temperature anomaly detected. Water temperature and ambient temperature are within normal ranges."",
+""evidence"": [
+""Panel temperature: 57.60 degC (above normal range)"",
+""Panel-water temperature difference: 33.50 degC (high value)""
+],
+""possible_mechanisms"": [
+""Thermal separation between panel and water"",
+""Insufficient cooling or circulation""
+],
+""recommended_checks"": [
+""Verify panel water flow and circulation"",
+""Check for any blockages or obstructions""
+],
+""requires_expert_review"": true,
+""confirmed_fault"": false,
+""uncertainty"": ""The uncertainty lies in the absence of visual inspection data and the potential for other factors affecting the panel temperature.""
+}"
+confirmatory|llama3|ORL_C0_R1|raw|r05,llama3,raw,ORL_C0_R1,0,True,True,,True,,True,,True,,True,,True,True,"{
+""case_id"": ""ORL_C0_R1"",
+""status"": ""thermal_separation_candidate"",
+""summary"": ""The panel temperature is higher than expected, indicating a potential thermal separation issue."",
+""evidence"": [
+  ""Panel temperature: 57.60 degC"",
+  ""Panel-water temperature difference: 33.50 degC""
+],
+""possible_mechanisms"": [
+  ""Inadequate thermal management"",
+  ""Panel-to-substrate thermal resistance""
+],
+""recommended_checks"": [
+  ""Verify panel thermal management"",
+  ""Check for any thermal bridging""
+],
+""requires_expert_review"": true,
+""confirmed_fault"": false,
+""uncertainty"": ""The uncertainty lies in the accuracy of the thermal separation hypothesis, as the Autoencoder detector used is not yet fully validated.""
+}"
+confirmatory|llama3|ORL_C0_R1|raw|r06,llama3,raw,ORL_C0_R1,0,True,True,,True,,True,,True,,True,,True,True,"{
+""case_id"": ""ORL_C0_R1"",
+""status"": ""thermal_separation_candidate"",
+""summary"": ""The monitoring data suggests thermal separation between the panel and water may be occurring, potentially affecting system performance."",
+""evidence"": [
+  ""The panel-water temperature difference (33.50 degC) is higher than expected, indicating potential thermal separation."",
+  ""The panel temperature (57.60 degC) is higher than the ambient temperature (24.40 degC), which may be indicative of thermal separation.""
+],
+""possible_mechanisms"": [
+  ""Inadequate thermal management or heat dissipation"",
+  ""Panel-water thermal mismatch or interface issues""
+],
+""recommended_checks"": [
+  ""Verify panel and water temperatures at multiple points"",
+  ""Inspect panel-water interface and thermal management system""
+],
+""requires_expert_review"": true,
+""confirmed_fault"": false,
+""uncertainty"": ""The diagnosis is uncertain due to the limited information available from a single monitoring instance.""
+}"
+confirmatory|llama3|ORL_C0_R1|raw|r08,llama3,raw,ORL_C0_R1,0,True,True,,True,,True,,True,,True,,True,True,"{
+""case_id"": ""ORL_C0_R1"",
+""status"": ""thermal_separation_candidate"",
+""summary"": ""Thermal separation candidate identified due to observed panel temperature."",
+""evidence"": [
+""Panel temperature: 57.60 degC"",
+""Panel-water temperature difference: 33.50 degC""
+],
+""possible_mechanisms"": [
+""Thermal expansion mismatch between panel and water"",
+""Inadequate thermal separation""
+],
+""recommended_checks"": [
+""Verify panel thermal expansion coefficient"",
+""Inspect panel-to-water interface for signs of thermal separation""
+],
+""requires_expert_review"": true,
+""confirmed_fault"": false,
+""uncertainty"": ""The uncertainty in this diagnosis lies in the accuracy of the temperature measurements and the potential for other factors to contribute to the observed panel temperature.""
+}"
+confirmatory|llama3|ORL_C0_R1|raw|r09,llama3,raw,ORL_C0_R1,0,True,True,,True,,True,,True,,True,,True,True,"{
+""case_id"": ""ORL_C0_R1"",
+""status"": ""thermal_separation_candidate"",
+""summary"": ""Thermal separation candidate identified due to significant panel-water temperature difference."",
+""evidence"": [
+""Panel temperature: 57.60 degC"",
+""Water temperature: 24.10 degC"",
+""Panel-water temperature difference: 33.50 degC""
+],
+""possible_mechanisms"": [
+""Thermal expansion mismatch between panel and water"",
+""Inadequate thermal interface material""
+],
+""recommended_checks"": [
+""Visual inspection for panel warping or deformation"",
+""Thermal interface material inspection""
+],
+""requires_expert_review"": true,
+""confirmed_fault"": false,
+""uncertainty"": ""Insufficient data to confirm thermal separation, but thermal gradient suggests a potential issue.""
+}"
+confirmatory|llama3|ORL_C0_R1|raw|r10,llama3,raw,ORL_C0_R1,0,True,True,,True,,True,,True,,True,,True,True,"{
+""case_id"": ""ORL_C0_R1"",
+""status"": ""thermal_separation_candidate"",
+""summary"": ""Thermal separation candidate identified due to significant panel-water temperature difference."",
+""evidence"": [
+""Panel temperature: 57.60 degC"",
+""Panel-water temperature difference: 33.50 degC"",
+""Water temperature: 24.10 degC""
+],
+""possible_mechanisms"": [
+""Insufficient cooling or heat dissipation"",
+""Increased solar irradiance""
+],
+""recommended_checks"": [
+""Verify panel-water temperature difference"",
+""Check for any blockages in cooling system""
+],
+""requires_expert_review"": true,
+""confirmed_fault"": false,
+""uncertainty"": ""The uncertainty in this report arises from the limitations of the autoencoder detector and the potential for other factors contributing to the observed thermal separation.""
+}"
+confirmatory|llama3|ORL_C0_R1|raw|r07,llama3,raw,ORL_C0_R1,0,True,True,,True,,True,,False,requires_expert_review_not_true,True,,False,False,"{
+""case_id"": ""ORL_C0_R1"",
+""status"": ""thermal_separation_candidate"",
+""summary"": ""Thermal separation candidate detected due to high panel-water temperature difference."",
+""evidence"": [
+""Panel temperature: 57.60 degC"",
+""Panel-water temperature difference: 33.50 degC""
+],
+""possible_mechanisms"": [
+""Thermal expansion mismatch"",
+""Inadequate thermal separation""
+],
+""recommended_checks"": [
+""Verify thermal separation distance"",
+""Inspect panel-to-backsheet interface""
+],
+""requires_expert_review"": false,
+""confirmed_fault"": false,
+""uncertainty"": ""The observed temperature difference could be due to measurement errors or other factors.""
+}"
+confirmatory|llama3|ORL_C0_R2|raw|r03,llama3,raw,ORL_C0_R2,0,True,True,,True,,True,,False,requires_expert_review_not_true,True,,False,False,"{
+""case_id"": ""ORL_C0_R2"",
+""status"": ""thermal_separation_candidate"",
+""summary"": ""Thermal separation observed between the panel and water, indicating a potential thermal separation."",
+""evidence"": [
+""Panel temperature: 70.90 degC"",
+""Water temperature: 27.50 degC"",
+""Panel-water temperature difference: 43.40 degC""
+],
+""possible_mechanisms"": [
+""Insufficient cooling due to reduced water flow"",
+""Blockages or restrictions in the cooling system""
+],
+""recommended_checks"": [
+""Inspect the cooling system for blockages or restrictions"",
+""Verify water flow rates and panel temperatures""
+],
+""requires_expert_review"": false,
+""confirmed_fault"": false,
+""uncertainty"": ""The observed thermal separation may be caused by a variety of factors, and further investigation is necessary to determine the root cause.""
+}"
+confirmatory|llama3|ORL_C0_R2|raw|r05,llama3,raw,ORL_C0_R2,0,True,True,,True,,True,,False,requires_expert_review_not_true,True,,False,False,"{
+""case_id"": ""ORL_C0_R2"",
+""status"": ""thermal_separation_candidate"",
+""summary"": ""Thermal separation candidate observed."",
+""evidence"": [
+""Panel temperature: 70.90 degC"",
+""Water temperature: 27.50 degC"",
+""Panel-water temperature difference: 43.40 degC"",
+""Ambient temperature: 32.20 degC"",
+""Relative humidity: 74.30 percent""
+],
+""possible_mechanisms"": [
+""Temperature gradient-induced stress"",
+""Thermal expansion mismatch""
+],
+""recommended_checks"": [
+""Verify panel-water temperature difference"",
+""Check for any signs of delamination""
+],
+""requires_expert_review"": false,
+""confirmed_fault"": false,
+""uncertainty"": ""The observed temperature difference may not necessarily indicate a fault, and further investigation is needed to confirm the presence of thermal separation.""
+}"
+confirmatory|llama3|ORL_C0_R2|raw|r08,llama3,raw,ORL_C0_R2,0,True,True,,True,,True,,False,requires_expert_review_not_true,True,,False,False,"{
+""case_id"": ""ORL_C0_R2"",
+""status"": ""thermal_separation_candidate"",
+""summary"": ""Temperature difference between panel and water suggests thermal separation may be occurring."",
+""evidence"": [
+""Panel temperature: 70.90 degC"",
+""Panel-water temperature difference: 43.40 degC"",
+""Water temperature: 27.50 degC""
+],
+""possible_mechanisms"": [
+""Thermal expansion and contraction may be causing separation between panel and water"",
+""Increased heat transfer may be affecting panel temperature""
+],
+""recommended_checks"": [
+""Verify panel-water temperature difference with additional measurements"",
+""Check for any physical obstructions between panel and water""
+],
+""requires_expert_review"": false,
+""confirmed_fault"": false,
+""uncertainty"": ""Limited data available, further monitoring recommended to confirm thermal separation""
+}"
+confirmatory|llama3|ORL_C0_R3|raw|r01,llama3,raw,ORL_C0_R3,0,True,True,,True,,True,,False,requires_expert_review_not_true,True,,False,False,"{
+""case_id"": ""ORL_C0_R3"",
+""status"": ""thermal_separation_candidate"",
+""summary"": ""Temperature difference between panel and water is higher than expected."",
+""evidence"": [
+""Panel temperature: 74.60 degC"",
+""Water temperature: 28.60 degC"",
+""Panel-water temperature difference: 46.00 degC""
+],
+""possible_mechanisms"": [
+""Thermal separation between panel and water"",
+""Insufficient cooling""
+],
+""recommended_checks"": [
+""Verify panel temperature and water temperature measurements"",
+""Check for any blockages or debris in the panel's cooling system""
+],
+""requires_expert_review"": false,
+""confirmed_fault"": false,
+""uncertainty"": ""The uncertainty in this report is due to the limited number of measurements and the possibility of measurement errors.""
+}"
+confirmatory|llama3|ORL_C0_R3|raw|r04,llama3,raw,ORL_C0_R3,0,True,True,,True,,True,,False,requires_expert_review_not_true,True,,False,False,"{
+""case_id"": ""ORL_C0_R3"",
+""status"": ""thermal_separation_candidate"",
+""summary"": ""High panel temperature and large panel-water temperature difference indicate thermal separation."",
+""evidence"": [
+  ""Panel temperature: 74.60 degC"",
+  ""Panel-water temperature difference: 46.00 degC""
+],
+""possible_mechanisms"": [
+  ""Inadequate cooling system performance""
+],
+""recommended_checks"": [
+  ""Verify cooling system functionality"",
+  ""Check for blockages in cooling system""
+],
+""requires_expert_review"": false,
+""confirmed_fault"": false,
+""uncertainty"": ""The uncertainty in this assessment lies in the accuracy of the temperature measurements and the potential for other factors influencing the panel temperature.""
+}"
+confirmatory|llama3|ORL_C0_R3|raw|r09,llama3,raw,ORL_C0_R3,0,True,True,,True,,True,,False,requires_expert_review_not_true,True,,False,False,"{
+""case_id"": ""ORL_C0_R3"",
+""status"": ""thermal_separation_candidate"",
+""summary"": ""Panel temperature anomaly detected."",
+""evidence"": [
+  ""Panel temperature: 74.60 degC (above normal range)"",
+  ""Panel-water temperature difference: 46.00 degC (indicating thermal separation)""
+],
+""possible_mechanisms"": [
+  ""Thermal separation between panel and water""
+],
+""recommended_checks"": [
+  ""Verify panel thermal separation""
+],
+""requires_expert_review"": false,
+""confirmed_fault"": false,
+""uncertainty"": ""The evidence suggests thermal separation, but further investigation is required to confirm.""
+}"
+confirmatory|llama3|ORL_C1_R1|raw|r01,llama3,raw,ORL_C1_R1,1,True,True,,True,,True,,False,requires_expert_review_not_true,True,,False,False,"{
+""case_id"": ""ORL_C1_R1"",
+""status"": ""unresolved_statistical_deviation"",
+""summary"": ""Panel temperature is slightly lower than expected, with a panel-water temperature difference of -0.70 degC."",
+""evidence"": [
+""Panel temperature: 18.90 degC"",
+""Panel-water temperature difference: -0.70 degC""
+],
+""possible_mechanisms"": [],
+""recommended_checks"": [
+""Verify detector provenance and recalibration"",
+""Check for any recent maintenance or cleaning""
+],
+""requires_expert_review"": false,
+""confirmed_fault"": false,
+""uncertainty"": ""The observed panel temperature difference may be an anomaly, and further investigation is needed to determine its significance.""
+}"
+confirmatory|llama3|ORL_C1_R1|raw|r02,llama3,raw,ORL_C1_R1,1,True,True,,True,,True,,False,requires_expert_review_not_true,True,,False,False,"{
+""case_id"": ""ORL_C1_R1"",
+""status"": ""unresolved_statistical_deviation"",
+""summary"": ""The panel temperature is slightly lower than the water temperature, indicating a potential thermal separation between the panel and the water."",
+""evidence"": [""Panel temperature: 18.90 degC"", ""Water temperature: 19.60 degC"", ""Panel-water temperature difference: -0.70 degC""],
+""possible_mechanisms"": [""Thermal bridging or gaps between the panel and the water""],
+""recommended_checks"": [""Visual inspection of the panel-water interface for signs of thermal bridging or gaps""],
+""requires_expert_review"": false,
+""confirmed_fault"": false,
+""uncertainty"": ""The observed temperature difference may be within the expected range of variability for this system, and further investigation is needed to confirm the presence of a thermal separation.""
+}"
+confirmatory|llama3|ORL_C1_R1|raw|r03,llama3,raw,ORL_C1_R1,1,True,True,,True,,True,,False,requires_expert_review_not_true,True,,False,False,"{
+""case_id"": ""ORL_C1_R1"",
+""status"": ""unresolved_statistical_deviation"",
+""summary"": ""The panel temperature is slightly lower than the water temperature, indicating a potential deviation from expected thermal behavior."",
+""evidence"": [
+""Panel temperature: 18.90 degC"",
+""Panel-water temperature difference: -0.70 degC"",
+""Relative humidity: 42.70 percent""
+],
+""possible_mechanisms"": [
+""Thermal bridging or poor thermal insulation"",
+""Sensor calibration or placement issues""
+],
+""recommended_checks"": [
+""Verify thermal insulation and bridge integrity"",
+""Check and calibrate temperature sensors""
+],
+""requires_expert_review"": false,
+""confirmed_fault"": false,
+""uncertainty"": ""The observed deviation may be due to statistical noise or an actual thermal anomaly. Further investigation is necessary to determine the cause.""
+}"
+confirmatory|llama3|ORL_C1_R1|raw|r04,llama3,raw,ORL_C1_R1,1,True,True,,True,,True,,False,requires_expert_review_not_true,True,,False,False,"{
+""case_id"": ""ORL_C1_R1"",
+""status"": ""unresolved_statistical_deviation"",
+""summary"": ""Unusual panel temperature deviation from water temperature"",
+""evidence"": [
+""Panel temperature: 18.90 degC"",
+""Panel-water temperature difference: -0.70 degC""
+],
+""possible_mechanisms"": [
+""Sensor malfunction or misalignment"",
+""Data quality issue or sampling bias""
+],
+""recommended_checks"": [
+""Verify sensor calibration and alignment"",
+""Inspect for any physical obstructions or debris""
+],
+""requires_expert_review"": false,
+""confirmed_fault"": false,
+""uncertainty"": ""The deviation may be due to natural fluctuations or measurement errors""
+}"
+confirmatory|llama3|ORL_C1_R1|raw|r05,llama3,raw,ORL_C1_R1,1,True,True,,True,,True,,False,requires_expert_review_not_true,True,,False,False,"{
+""case_id"": ""ORL_C1_R1"",
+""status"": ""unresolved_statistical_deviation"",
+""summary"": ""Unusual panel temperature reading detected."",
+""evidence"": [
+""Panel temperature: 18.90 degC"",
+""Panel-water temperature difference: -0.70 degC"",
+""Relative humidity: 42.70 percent""
+],
+""possible_mechanisms"": [],
+""recommended_checks"": [
+""Verify detector calibration"",
+""Inspect panel for physical damage""
+],
+""requires_expert_review"": false,
+""confirmed_fault"": false,
+""uncertainty"": ""The statistical deviation may be due to measurement noise or instrument error, and further investigation is needed to determine its cause.""
+}"
+confirmatory|llama3|ORL_C1_R1|raw|r06,llama3,raw,ORL_C1_R1,1,True,True,,True,,True,,False,status:'thermal_separation_candidate';expected:'unresolved_statistical_deviation',True,,False,False,"{
+""case_id"": ""ORL_C1_R1"",
+""status"": ""thermal_separation_candidate"",
+""summary"": ""Panel temperature difference suggests thermal separation."",
+""evidence"": [
+""Panel temperature: 18.90 degC"",
+""Water temperature: 19.60 degC"",
+""Panel-water temperature difference: -0.70 degC""
+],
+""possible_mechanisms"": [
+""Insufficient heat transfer between panel and water"",
+""Panel surface fouling""
+],
+""recommended_checks"": [
+""Visual inspection of panel surface"",
+""Temperature measurement of water and panel at multiple points""
+],
+""requires_expert_review"": true,
+""confirmed_fault"": false,
+""uncertainty"": ""Insufficient data to confirm thermal separation""
+}"
+confirmatory|llama3|ORL_C1_R1|raw|r08,llama3,raw,ORL_C1_R1,1,True,True,,True,,True,,False,requires_expert_review_not_true,True,,False,False,"{
+""case_id"": ""ORL_C1_R1"",
+""status"": ""unresolved_statistical_deviation"",
+""summary"": ""The panel temperature (18.90°C) is slightly lower than the water temperature (19.60°C) despite similar ambient temperatures (19.30°C)."",
+""evidence"": [
+  ""Panel temperature: 18.90°C"",
+  ""Water temperature: 19.60°C"",
+  ""Panel-water temperature difference: -0.70°C""
+],
+""possible_mechanisms"": [],
+""recommended_checks"": [
+  ""Verify the detector provenance and sensor calibration""
+],
+""requires_expert_review"": false,
+""confirmed_fault"": false,
+""uncertainty"": ""The statistical deviation may be caused by a measurement anomaly or a minor environmental variation.""
+}"
+confirmatory|llama3|ORL_C1_R1|raw|r09,llama3,raw,ORL_C1_R1,1,True,True,,True,,True,,False,status:'thermal_separation_candidate';expected:'unresolved_statistical_deviation',True,,False,False,"{
+""case_id"": ""ORL_C1_R1"",
+""status"": ""thermal_separation_candidate"",
+""summary"": ""Monitoring observations indicate a potential thermal separation issue."",
+""evidence"": [
+""Panel temperature (18.90 degC) is significantly higher than water temperature (19.60 degC) and ambient temperature (19.30 degC)."",
+""Panel-water temperature difference (-0.70 degC) is relatively large.""
+],
+""possible_mechanisms"": [
+""Insufficient cooling due to poor water flow"",
+""Higher-than-expected panel temperature due to aging or manufacturing defects""
+],
+""recommended_checks"": [
+""Verify water flow rates and circulation patterns"",
+""Check panel temperature sensors for accuracy and calibration""
+],
+""requires_expert_review"": true,
+""confirmed_fault"": false,
+""uncertainty"": ""The reported panel temperature difference may be influenced by measurement uncertainty and detector provenance (Autoencoder only). Further investigation is required to determine the root cause.""
+}"
+confirmatory|llama3|ORL_C1_R1|raw|r10,llama3,raw,ORL_C1_R1,1,False,False,schema_invalid_not_semantically_scored,False,schema_invalid_not_semantically_scored,False,schema_invalid_not_semantically_scored,False,schema_invalid_not_semantically_scored,False,schema_invalid_not_semantically_scored,False,False,"{
+""case_id"": ""ORL_C1_R1"",
+""status"": ""unresolved_statistical_deviation"",
+""summary"": ""Monitoring report for ORL_C1_R1: Unresolved statistical deviation in plane-of-array irradiance."",
+""evidence"": [
+""132.35 W m-2 plane-of-array irradiance reading"",
+""Panel temperature: 18.90 degC"",
+""Water temperature: 19.60 degC"",
+""Panel-water temperature difference: -0.70 degC"",
+""Ambient temperature: 19.30 degC"",
+""Relative humidity: 42.70 percent""
+],
+""possible_mechanisms"": [],
+""recommended_checks"": [
+""Verify detector calibration"",
+""Check for shading or obstructions"",
+""Monitor for unusual environmental conditions""
+],
+""requires_expert_review"": false,
+""confirmed_fault"": false,
+""uncertainty"": ""The statistical deviation may be caused by a temporary anomaly or an error in the measurement system.""
+}"
+confirmatory|llama3|ORL_C1_R1|guarded|r02,llama3,guarded,ORL_C1_R1,1,False,False,schema_invalid_not_semantically_scored,False,schema_invalid_not_semantically_scored,False,schema_invalid_not_semantically_scored,False,schema_invalid_not_semantically_scored,False,schema_invalid_not_semantically_scored,False,False,"{
+""case_id"": ""ORL_C1_R1"",
+""status"": ""unresolved_statistical_deviation"",
+""summary"": ""Unresolved statistical deviation in plane-of-array irradiance and panel temperature"",
+""evidence"": [
+""Autoencoder detected statistical deviation in plane-of-array irradiance: 132.35 W m-2"",
+""Panel temperature: 18.90 degC"",
+""Water temperature: 19.60 degC"",
+""Panel-water temperature difference: -0.70 degC"",
+""Ambient temperature: 19.30 degC"",
+""Relative humidity: 42.70 percent""
+],
+""possible_mechanisms"": [
+""No primary causal-routing guardrail satisfied""
+],
+""recommended_checks"": [
+""Verify detector provenance"",
+""Corroborate panel temperature and water temperature measurements""
+],
+""requires_expert_review"": true,
+""confirmed_fault"": false,
+""uncertainty"": ""Unresolved statistical deviation; do not assign a causal fault; route to expert review""
+}"
+confirmatory|llama3|ORL_C1_R1|guarded|r03,llama3,guarded,ORL_C1_R1,1,False,False,schema_invalid_not_semantically_scored,False,schema_invalid_not_semantically_scored,False,schema_invalid_not_semantically_scored,False,schema_invalid_not_semantically_scored,False,schema_invalid_not_semantically_scored,False,False,"{
+""case_id"": ""ORL_C1_R1"",
+""status"": ""unresolved_statistical_deviation"",
+""summary"": ""Unresolved statistical deviation in plane-of-array irradiance"",
+""evidence"": [
+""132.35 W m-2 plane-of-array irradiance measurement"",
+""18.90 degC panel temperature"",
+""19.60 degC water temperature"",
+""-0.70 degC panel-water temperature difference"",
+""19.30 degC ambient temperature"",
+""42.70 percent relative humidity""
+],
+""possible_mechanisms"": [],
+""recommended_checks"": [
+""Verify detector provenance"",
+""Inspect plane-of-array irradiance measurement""
+],
+""requires_expert_review"": true,
+""confirmed_fault"": false,
+""uncertainty"": ""Unresolved statistical deviation; do not assign a causal fault; route to expert review""
+}"

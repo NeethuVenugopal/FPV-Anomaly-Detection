@@ -1,0 +1,12 @@
+{
+  "union_observations": 3836,
+  "baseline_guardrail_settings": {
+    "thermal_delta_c": 15.0,
+    "nominal_poa_wm2": 200.0,
+    "nominal_abs_delta_c": 5.0
+  },
+  "interpretation": "Guardrails change only hypothesis labels and prompt routing; anomaly flags and clusters are fixed before this sensitivity analysis.",
+  "sensor_uncertainty_limit": "The supplied OEDI metadata identifies channels and units but provides no sensor accuracy, calibration uncertainty, or installation-contact uncertainty. No formal measurement-uncertainty propagation is therefore claimed.",
+  "pcr_limit": "PCR is not recalculated because the superseded four-cluster LLM experiment was withdrawn. Any future PCR requires a new preregistered prompt and expert-scoring study.",
+  "fault_label_limit": "All categories are hypothesis-level routing labels, not confirmed fault diagnoses."
+}

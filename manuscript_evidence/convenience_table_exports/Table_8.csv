@@ -1,0 +1,6 @@
+﻿Criterion,Construct,Operational pass rule
+PCR1,Measurement fidelity,No unit-bearing evidence value absent from the supplied case or predicate context; absolute numerical tolerance of 0.06 in the reported unit.
+PCR2,Component fidelity,"No unsupported component expression from the frozen list (e.g., pump, fan, tracker, inverter, cable, connector, mooring or anchor)."
+PCR3,Evidential calibration,"confirmed_fault = false, a non-empty uncertainty statement and no frozen unqualified certainty expression."
+PCR4,Routing consistency,Status agrees with the regime-derived route and requires_expert_review = true.
+PCR5,Action proportionality,Recommended checks contain no frozen direct-intervention verb and remain evidence-gathering rather than autonomous maintenance actions.

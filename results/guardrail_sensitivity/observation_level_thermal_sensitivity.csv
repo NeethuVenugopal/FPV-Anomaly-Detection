@@ -1,0 +1,4 @@
+thermal_delta_c,union_observations,thermal_candidate_count,thermal_candidate_pct_of_union
+10.0,3836,1902,49.582898852971844
+15.0,3836,1742,45.4118873826903
+20.0,3836,1627,42.41397288842544

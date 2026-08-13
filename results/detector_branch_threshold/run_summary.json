@@ -1,0 +1,21 @@
+{
+  "reference_observations": 148342,
+  "evaluation_observations": 204572,
+  "features_used_for_detection_and_clustering": [
+    "poa_wm2",
+    "panel_temp_c",
+    "delta_panel_water_c",
+    "ambient_temp_c",
+    "rh_pct"
+  ],
+  "power_used_for_detection_or_clustering": false,
+  "reference_threshold_quantile": 0.99,
+  "if_threshold": 0.6281616150080762,
+  "ae_threshold": 1.0685750034831685,
+  "branch_overlap": {
+    "if_ae_intersection_count": 74,
+    "if_ae_union_count": 3836,
+    "if_ae_jaccard": 0.01929092805005214
+  },
+  "physics_nominal_proxy_warning": "This proxy is not ground truth and cannot be reported as a false-positive rate."
+}

@@ -1,0 +1,34 @@
+{
+  "status": "passed",
+  "expected": {
+    "llm_generations": {
+      "mistral": 180,
+      "llama3": 180,
+      "qwen2": 180
+    },
+    "deterministic_reports": 9,
+    "manuscript_tables": 9,
+    "manuscript_figures": 4
+  },
+  "actual_record_counts": {
+    "mistral": 180,
+    "llama3": 180,
+    "qwen2": 180,
+    "deterministic": 9
+  },
+  "representative_case_file": {
+    "packaged_sha256": "cad2190a771352ec0c03515d97c5e6edfa37840c1e7ff023b31deb1cbfeea838",
+    "columns": 14,
+    "rows": 9,
+    "validation": "Corrected post-validation case file; values and prompts are retained in the frozen generation records.",
+    "metadata_note": "The historical audit metadata records a different byte hash for the cloud-runtime copy. That exact byte representation was not present in the downloaded results archive; the archived generation JSONL files preserve the exact rendered prompts used for every output."
+  },
+  "source_manuscript": "FPV_Latest_Manuscript_Table_Figure_Integrated_Clean.docx",
+  "notes": [
+    "Article tables are convenience exports copied programmatically from the final clean manuscript; they are not independent derivations or verification evidence.",
+    "The detector and dependent outputs were regenerated together on 2026-08-13 in the documented Windows TensorFlow/Keras environment.",
+    "Thirty-six manuscript-facing detector, sensitivity, clustering and epoch checks passed; see MANUSCRIPT_RESULT_RECONCILIATION.json.",
+    "Table 5 representative runtimes were not generated in the same execution as the archived rerun used for flag counts. Runtime is hardware- and execution-dependent; archived rerun timings are retained separately.",
+    "The LLM result hashes and expected counts are independently recorded in confirmatory_deterministic_pcr_v2_metadata.json."
+  ]
+}

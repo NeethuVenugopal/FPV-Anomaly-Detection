@@ -1,0 +1,33 @@
+{
+  "protocol_version": "comment9-pilot-v1",
+  "random_seed": 42,
+  "pilot_repetitions_per_case_condition": 3,
+  "primary_repetitions_per_case_condition": 10,
+  "temperature": 0.7,
+  "top_p": 0.9,
+  "max_new_tokens": 384,
+  "do_sample": true,
+  "quantization": "bitsandbytes NF4 4-bit",
+  "models": {
+    "mistral": {
+      "model_id": "mistralai/Mistral-7B-Instruct-v0.3",
+      "revision": "main"
+    },
+    "llama3": {
+      "model_id": "meta-llama/Meta-Llama-3-8B-Instruct",
+      "revision": "main",
+      "gated": true
+    },
+    "qwen2": {
+      "model_id": "Qwen/Qwen2-7B-Instruct",
+      "revision": "main"
+    }
+  },
+  "prompt_conditions": ["raw", "guarded"],
+  "notes": [
+    "Resolve and record each model commit SHA before inference.",
+    "Run one model at a time.",
+    "Pilot results are not the final manuscript results.",
+    "PCR requires two independent blinded raters and adjudication of disagreements."
+  ]
+}

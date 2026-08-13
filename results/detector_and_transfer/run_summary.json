@@ -1,0 +1,56 @@
+{
+  "seed": 42,
+  "tensorflow_version": "2.21.0",
+  "daylight_poa_threshold_wm2": 50.0,
+  "minimum_valid_panel_sensors": 8,
+  "features": [
+    "poa_wm2",
+    "panel_temp_c",
+    "delta_panel_water_c",
+    "ambient_temp_c",
+    "rh_pct"
+  ],
+  "autoencoder": {
+    "framework": "TensorFlow/Keras",
+    "architecture": [
+      5,
+      4,
+      2,
+      4,
+      5
+    ],
+    "latent_dimension": 2,
+    "hidden_activation": "relu",
+    "output_activation": "linear",
+    "loss": "mean_squared_error",
+    "optimizer": "Adam",
+    "learning_rate": 0.001,
+    "batch_size": 256,
+    "maximum_epochs": 50,
+    "early_stopping_patience": 5,
+    "reference_only_validation_fraction": 0.1
+  },
+  "orlando_training_observations_2022": 148342,
+  "orlando_later_observations": 204572,
+  "windsor_observations": 406315,
+  "windsor_reference_observations": 226729,
+  "windsor_future_evaluation_observations": 162864,
+  "minimum_raw_month_coverage_pct": 90.0,
+  "minimum_core_sensor_availability_pct": 80.0,
+  "matched_future_months": [
+    "2023-10",
+    "2023-11",
+    "2023-12",
+    "2024-01",
+    "2024-02",
+    "2024-04",
+    "2024-05",
+    "2024-06"
+  ],
+  "limitations": [
+    "No independently verified fault labels are available.",
+    "Cross-site results measure statistical/operational transfer, not diagnostic accuracy.",
+    "The source reference period is not assumed to be fault-free.",
+    "Hydro-thermal threshold sensitivity is evaluated separately."
+  ]
+}

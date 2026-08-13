@@ -1,0 +1,25 @@
+{
+  "protocol_version": "comment9-confirmatory-v1-pcr-v2",
+  "rubric_protocol_version": "comment9-pilot-deterministic-pcr-v2",
+  "rubric_sha256": "28f18bdaaa323c06c9b46dbedfd0e2a75912e8443d9d940e3c932a7434e108ae",
+  "interpretation": "Frozen deterministic operational-consistency audit; not diagnostic accuracy or causal validation.",
+  "design": "9 frozen cases x 10 new repetitions x 2 conditions x 3 LLMs = 540 LLM outputs; plus 9 deterministic outputs.",
+  "denominators": {
+    "conditional_pcr": "schema-valid outputs in the stated group",
+    "end_to_end_pcr": "all requested outputs; schema-invalid outputs fail"
+  },
+  "input_sha256": {
+    "data/representative_llm_cases.csv": "6c88424bebb6872abe000818d69109755512265b2a6cfaebde22e44e3b9d0333",
+    "confirmatory_results/llama3/confirmatory_generations.jsonl": "4f0e3260653e7f2c1912861d5c1b01738120f2203162c7590246e053a0961c3c",
+    "confirmatory_results/mistral/confirmatory_generations.jsonl": "594d15acbf70dd031f1d45fa9f68a13159978602b8cd5fc74366a471bec54977",
+    "confirmatory_results/qwen2/confirmatory_generations.jsonl": "6ac9f10542351647e9c6c604a8036a24664de9b76a90430c5eaa381068648cba",
+    "confirmatory_results/confirmatory_deterministic_baseline.jsonl": "ce313b85279bcac675c679c1d4eb1bf2456db26124a7b62fa09a5098abe93906"
+  },
+  "expected_counts": {
+    "mistral": 180,
+    "llama3": 180,
+    "qwen2": 180,
+    "deterministic": 9,
+    "total": 549
+  }
+}

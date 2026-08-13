@@ -1,0 +1,2 @@
+target_site,reference_period,reference_observations,if_score_99th_percentile,ae_mse_99th_percentile,model_weights_retrained
+Windsor,2022-10-01 to 2023-09-30,226729,0.5948654776354393,0.6797764936661614,False

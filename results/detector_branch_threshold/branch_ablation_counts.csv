@@ -1,0 +1,5 @@
+setting,rule,observations,flag_count,flag_rate_pct
+"Orlando temporal, 99th-percentile thresholds",Isolation Forest,204572,696,0.3402225133449348
+"Orlando temporal, 99th-percentile thresholds",Dense autoencoder,204572,3214,1.5710849969692822
+"Orlando temporal, 99th-percentile thresholds",Intersection,204572,74,0.036173083315409735
+"Orlando temporal, 99th-percentile thresholds",Union,204572,3836,1.8751344269988073

@@ -1,0 +1,2 @@
+comparison,reference_rows_removed,reference_rows_removed_pct,baseline_future_union_count,screened_future_union_count,baseline_future_union_rate_pct,screened_future_union_rate_pct,absolute_rate_change_percentage_points,flag_jaccard
+Baseline versus screened-reference model,2526,1.7028218575993312,3836,7383,1.8751344269988073,3.6089982988874336,1.7338638718886263,0.3835244789739795

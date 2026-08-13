@@ -1,0 +1,6 @@
+method,evaluation_observations,flag_count,flag_rate_pct,interpretation
+Isolation Forest,204572,1494,0.73030522261111,Anomaly-flagging proportion; not diagnostic accuracy
+Dense autoencoder,204572,260,0.1270946170541423,Anomaly-flagging proportion; not diagnostic accuracy
+One-Class SVM,204572,15400,7.527911933206891,Anomaly-flagging proportion; not diagnostic accuracy
+Local Outlier Factor,204572,25348,12.390747511878459,Anomaly-flagging proportion; not diagnostic accuracy
+IF-AE union,204572,1710,0.8358915198560898,Anomaly-flagging proportion; not diagnostic accuracy

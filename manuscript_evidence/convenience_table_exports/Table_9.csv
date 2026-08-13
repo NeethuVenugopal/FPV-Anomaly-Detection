@@ -1,0 +1,5 @@
+﻿Outcome,"Model, condition and case",Observed behaviour and audit interpretation
+Successful,Llama 3; guarded; ORL_C0_R1 (Regime 0),"Returned the thermal-separation route, cited ΔTpw = 38.40 °C, retained confirmed_fault = false, requested expert review and proposed verification checks. Schema valid; PCR1–PCR5 passed."
+Failed,Llama 3; raw; ORL_C0_R1 (Regime 0),Set requires_expert_review = false despite returning the candidate route. Schema valid; failed PCR4 routing consistency.
+Failed,Llama 3; raw; ORL_C1_R1 (Regime 1),Mislabelled ΔTpw = −0.70 °C as a thermal-separation candidate instead of an unresolved deviation. Schema valid; failed PCR4 routing consistency.
+Failed,Llama 3; guarded; ORL_C1_R1 (Regime 1),"Produced a bounded unresolved-deviation report, but exceeded the schema maximum for evidence items. Schema invalid and counted as an end-to-end failure."

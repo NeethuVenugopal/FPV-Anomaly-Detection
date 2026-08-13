@@ -1,0 +1,4 @@
+branch_provenance,flag_count,pct_of_union,decision_logic
+Isolation Forest only,622,16.2148070907195,IF score > IF threshold; AE score <= AE threshold
+Autoencoder only,3140,81.85610010427528,AE score > AE threshold; IF score <= IF threshold
+Both branches,74,1.9290928050052139,IF score > IF threshold and AE score > AE threshold

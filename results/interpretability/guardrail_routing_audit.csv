@@ -1,0 +1,4 @@
+cluster,poa_wm2,panel_temp_c,delta_panel_water_c,ambient_temp_c,rh_pct,cluster_observations,thermal_threshold_c,thermal_threshold_margin_c,triggered_predicate,guardrail_category,prompt_routing,interpretation_limit
+0.0,411.05,65.9,38.400000000000006,29.0,86.4,1642.0,15.0,23.400000000000006,median delta_panel_water_c (38.40 C) > 15.00 C,Thermal-separation candidate,Constrained diagnostic prompt,Hypothesis-level routing outcome; not a verified fault diagnosis
+1.0,128.45,24.8,2.8999999999999986,22.9,41.6,1617.0,15.0,-12.100000000000001,No primary causal-routing guardrail satisfied,Unresolved statistical deviation,Expert review,Hypothesis-level routing outcome; not a verified fault diagnosis
+2.0,132.9,10.0,-7.099999999999998,9.7,93.4,577.0,15.0,-22.099999999999998,No primary causal-routing guardrail satisfied,Unresolved statistical deviation,Expert review,Hypothesis-level routing outcome; not a verified fault diagnosis
